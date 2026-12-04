@@ -4,7 +4,7 @@ Aplikasi kamus sederhana berbasis **GUI Java (Swing)** untuk menerjemahkan kata 
 
 ## Daftar Isi
 
-- [Nama Kelompok](#Nama-Kelompok)
+- [Nama Kelompok](#nama-kelompok)
 - [Fitur Utama](#fitur-utama)
 - [Teknologi yang Digunakan](#teknologi-yang-digunakan)
 - [Prasyarat Instalasi](#prasyarat-instalasi)
@@ -52,7 +52,7 @@ Aplikasi kamus sederhana berbasis **GUI Java (Swing)** untuk menerjemahkan kata 
   java -version
   ```
 
-- (Opsional) **IntelliJ IDEA** atau IDE Java lain seperti NetBeans, Eclipse, atau VS Code.
+- (Opsional) **IntelliJ IDEA** atau IDE Java lain seperti NetBeans,atau VS Code.
 - (Opsional) **Git** untuk mengunduh project lewat terminal.
 
 ## Susunan Project
