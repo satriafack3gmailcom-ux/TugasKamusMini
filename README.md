@@ -109,8 +109,7 @@ java KamusMini
 
 **Kata ditemukan** (input `computer` menghasilkan `komputer`):
 
-![Tampilan program Kamus Mini]https://github.com/satriafack3gmailcom-ux/TugasKamusMini/blob/d1d417f6d8961e826885038b51d833a2b07b7f9d/Screenshot%202026-12-03%20234334.png
-
+![Tampilan program Kamus Mini](https://github.com/satriafack3gmailcom-ux/TugasKamusMini/blob/d1d417f6d8961e826885038b51d833a2b07b7f9d/Screenshot%202026-12-03%20234334.png?raw=true)
 ## Penjelasan Kode
 
 - **`kamus`** adalah `HashMap<String, String>` yang diisi satu kali di blok `static` dari array pasangan kata memakai `put()`.
