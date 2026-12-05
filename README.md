@@ -39,16 +39,16 @@ Kamus berisi **100 kosakata** yang dikelompokkan ke dalam **9 kategori**. Seluru
 
 | No | Kategori | Jumlah | Daftar Kata (Inggris = Indonesia) |
 |----|----------|:------:|-----------------------------------|
-| 1 | Benda & Tempat | 20 | apple = apel, book = buku, computer = komputer, house = rumah, car = mobil, bicycle = sepeda, school = sekolah, table = meja, chair = kursi, door = pintu |
+| 1 | Benda & Tempat | 10 | apple = apel, book = buku, computer = komputer, house = rumah, car = mobil, bicycle = sepeda, school = sekolah, table = meja, chair = kursi, door = pintu |
 | 2 | Orang & Keluarga | 12 | teacher = guru, student = siswa, friend = teman, family = keluarga, mother = ibu, father = ayah, brother = saudara laki-laki, sister = saudara perempuan, child = anak, man = laki-laki, woman = perempuan, baby = bayi |
 | 3 | Hewan | 8 | dog = anjing, cat = kucing, bird = burung, fish = ikan, horse = kuda, cow = sapi, chicken = ayam, rabbit = kelinci |
-| 4 | Makanan & Minuman | 13 | water = air, food = makanan, rice = nasi, bread = roti, milk = susu, egg = telur, meat = daging, vegetable = sayur, fruit = buah, coffee = kopi, tea = teh, sugar = gula |
-| 5 | Alam | 19 | fire = api, tree = pohon, sea = laut, river = sungai, mountain = gunung, forest = hutan, beach = pantai, sun = matahari, moon = bulan, star = bintang, sky = langit, rain = hujan, wind = angin, cloud = awan |
+| 4 | Makanan & Minuman | 12 | water = air, food = makanan, rice = nasi, bread = roti, milk = susu, egg = telur, meat = daging, vegetable = sayur, fruit = buah, coffee = kopi, tea = teh, sugar = gula |
+| 5 | Alam | 14 | fire = api, tree = pohon, sea = laut, river = sungai, mountain = gunung, forest = hutan, beach = pantai, sun = matahari, moon = bulan, star = bintang, sky = langit, rain = hujan, wind = angin, cloud = awan |
 | 6 | Warna | 6 | red = merah, blue = biru, green = hijau, yellow = kuning, black = hitam, white = putih |
-| 7 | Kata Sifat | 17 | big = besar, small = kecil, long = panjang, short = pendek, hot = panas, cold = dingin, new = baru, old = lama, good = baik, bad = buruk, beautiful = cantik, happy = senang |
-| 8 | Kata Kerja | 20 | run = berlari, walk = berjalan, eat = makan, drink = minum, sleep = tidur, read = membaca, write = menulis, speak = berbicara, listen = mendengarkan, see = melihat, learn = belajar, teach = mengajar, work = bekerja, play = bermain, buy = membeli |
+| 7 | Kata Sifat | 12 | big = besar, small = kecil, long = panjang, short = pendek, hot = panas, cold = dingin, new = baru, old = lama, good = baik, bad = buruk, beautiful = cantik, happy = senang |
+| 8 | Kata Kerja | 15 | run = berlari, walk = berjalan, eat = makan, drink = minum, sleep = tidur, read = membaca, write = menulis, speak = berbicara, listen = mendengarkan, see = melihat, learn = belajar, teach = mengajar, work = bekerja, play = bermain, buy = membeli |
 | 9 | Waktu & Lain-Lain | 11 | time = waktu, day = hari, night = malam, morning = pagi, week = minggu, month = bulan, year = tahun, language = bahasa, number = angka, hello = halo, thanks = terima kasih |
-| | **Total** | **126** | |
+| | **Total** | **100** | |
 
 ## Teknologi yang Digunakan
 
