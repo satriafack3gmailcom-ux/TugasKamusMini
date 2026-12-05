@@ -35,11 +35,11 @@ Aplikasi kamus sederhana berbasis **GUI Java (Swing)** untuk menerjemahkan kata 
 
 ### Daftar Kategori Kosakata
 
-Kamus berisi **126 kosakata** yang dikelompokkan ke dalam **9 kategori**. Seluruh data disimpan di `HashMap<String, String>` pada file `KamusMini.java`.
+Kamus berisi **100 kosakata** yang dikelompokkan ke dalam **9 kategori**. Seluruh data disimpan di `HashMap<String, String>` pada file `KamusMini.java`.
 
 | No | Kategori | Jumlah | Daftar Kata (Inggris = Indonesia) |
 |----|----------|:------:|-----------------------------------|
-| 1 | Benda & Tempat | 20 | apple = apel, book = buku, computer = komputer, house = rumah, car = mobil, bicycle = sepeda, school = sekolah, table = meja, chair = kursi, door = pintu, window = jendela, room = kamar, kitchen = dapur, bed = tempat tidur, street = jalan |
+| 1 | Benda & Tempat | 20 | apple = apel, book = buku, computer = komputer, house = rumah, car = mobil, bicycle = sepeda, school = sekolah, table = meja, chair = kursi, door = pintu |
 | 2 | Orang & Keluarga | 12 | teacher = guru, student = siswa, friend = teman, family = keluarga, mother = ibu, father = ayah, brother = saudara laki-laki, sister = saudara perempuan, child = anak, man = laki-laki, woman = perempuan, baby = bayi |
 | 3 | Hewan | 8 | dog = anjing, cat = kucing, bird = burung, fish = ikan, horse = kuda, cow = sapi, chicken = ayam, rabbit = kelinci |
 | 4 | Makanan & Minuman | 13 | water = air, food = makanan, rice = nasi, bread = roti, milk = susu, egg = telur, meat = daging, vegetable = sayur, fruit = buah, coffee = kopi, tea = teh, sugar = gula |
