@@ -40,9 +40,7 @@ public class KamusMini {
                 // benda & tempat
                 {"apple", "apel"}, {"book", "buku"}, {"computer", "komputer"}, {"house", "rumah"},
                 {"car", "mobil"}, {"bicycle", "sepeda"}, {"school", "sekolah"}, {"table", "meja"},
-                {"chair", "kursi"}, {"door", "pintu"}, {"window", "jendela"}, {"room", "kamar"},
-                {"kitchen", "dapur"}, {"bed", "tempat tidur"}, {"street", "jalan"}, {"city", "kota"},
-                {"village", "desa"}, {"country", "negara"}, {"phone", "telepon"}, {"money", "uang"},
+                {"chair", "kursi"}, {"door", "pintu"},
                 // orang & keluarga
                 {"teacher", "guru"}, {"student", "siswa"}, {"friend", "teman"}, {"family", "keluarga"},
                 {"mother", "ibu"}, {"father", "ayah"}, {"brother", "saudara laki-laki"},
@@ -54,13 +52,12 @@ public class KamusMini {
                 // makanan & minuman
                 {"water", "air"}, {"food", "makanan"}, {"rice", "nasi"}, {"bread", "roti"},
                 {"milk", "susu"}, {"egg", "telur"}, {"meat", "daging"}, {"vegetable", "sayur"},
-                {"fruit", "buah"}, {"coffee", "kopi"}, {"tea", "teh"}, {"sugar", "gula"}, {"salt", "garam"},
+                {"fruit", "buah"}, {"coffee", "kopi"}, {"tea", "teh"}, {"sugar", "gula"},
                 // alam
                 {"fire", "api"}, {"tree", "pohon"}, {"sea", "laut"}, {"river", "sungai"},
                 {"mountain", "gunung"}, {"forest", "hutan"}, {"beach", "pantai"}, {"sun", "matahari"},
                 {"moon", "bulan"}, {"star", "bintang"}, {"sky", "langit"}, {"rain", "hujan"},
-                {"wind", "angin"}, {"cloud", "awan"}, {"earth", "bumi"}, {"flower", "bunga"},
-                {"grass", "rumput"}, {"stone", "batu"}, {"sand", "pasir"},
+                {"wind", "angin"}, {"cloud", "awan"},
                 // warna
                 {"red", "merah"}, {"blue", "biru"}, {"green", "hijau"}, {"yellow", "kuning"},
                 {"black", "hitam"}, {"white", "putih"},
@@ -68,15 +65,13 @@ public class KamusMini {
                 {"big", "besar"}, {"small", "kecil"}, {"long", "panjang"}, {"short", "pendek"},
                 {"hot", "panas"}, {"cold", "dingin"}, {"new", "baru"}, {"old", "lama"},
                 {"good", "baik"}, {"bad", "buruk"}, {"beautiful", "cantik"}, {"happy", "senang"},
-                {"sad", "sedih"}, {"fast", "cepat"}, {"slow", "lambat"}, {"easy", "mudah"},
-                {"difficult", "sulit"},
+
                 // kata kerja
                 {"run", "berlari"}, {"walk", "berjalan"}, {"eat", "makan"}, {"drink", "minum"},
                 {"sleep", "tidur"}, {"read", "membaca"}, {"write", "menulis"}, {"speak", "berbicara"},
                 {"listen", "mendengarkan"}, {"see", "melihat"}, {"learn", "belajar"},
                 {"teach", "mengajar"}, {"work", "bekerja"}, {"play", "bermain"}, {"buy", "membeli"},
-                {"sell", "menjual"}, {"open", "membuka"}, {"close", "menutup"}, {"love", "cinta"},
-                {"hate", "benci"},
+
                 // waktu & lain-lain
                 {"time", "waktu"}, {"day", "hari"}, {"night", "malam"}, {"morning", "pagi"},
                 {"week", "minggu"}, {"month", "bulan"}, {"year", "tahun"}, {"language", "bahasa"},
